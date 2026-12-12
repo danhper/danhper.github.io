@@ -1,14 +1,10 @@
-- title: "home"
-  href: "/"
-
-- title: "CV"
-  href: "cv/"
-
-- title: "Research"
-  href: "research/"
-
-- title: "Talks"
-  href: "talks/"
-
-- title: "Blog"
-  href: "blog/"
+- title: Home
+  href: /
+- title: Research
+  href: /research/
+- title: Talks
+  href: /talks/
+- title: Blog
+  href: /blog/
+- title: CV
+  href: /cv/

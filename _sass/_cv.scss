@@ -6,11 +6,11 @@
   section {
     line-height: 1.5;
 
-    font-size: 13pt;
+    margin-bottom: 1.6em;
 
     h3 {
-      font-size: 15pt;
-      font-weight: normal;
+      font-size: 20px;
+      font-weight: 600;
     }
 
     p, dl {
@@ -18,10 +18,11 @@
     }
 
     ul {
-      margin-left: 2em;
+      margin-top: .5em;
     }
 
     .info {
+      color: $text-light-color;
       font-size: $small-font-size;
       .period {
         &:not(.period-only)::after {

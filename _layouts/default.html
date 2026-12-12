@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   {% include head.html %}
 
   <body>
     <div class="page">
       {% include header.html %}
 
-      <main class="content">
+      <main class="content{% if page.url == '/' %} home{% endif %}">
         {{ content }}
       </main>
 
