@@ -12,7 +12,12 @@ layout: default
       <a href="https://scholar.google.com/citations?user={{ site.author.google_scholar_username }}">Scholar</a>
     </div>
   </div>
-  <img src="{{ '/images/computer.svg' | relative_url }}" alt="" width="360" height="300">
+  <div class="portrait">
+    <div class="portrait-window">
+      <div class="portrait-title" aria-hidden="true">daniel.jpg</div>
+      <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}">
+    </div>
+  </div>
 </section>
 
 <section class="home-section">
