@@ -12,13 +12,42 @@ $mono: Console, monospace;
 $small-font-size: .9em;
 $vsmall-font-size: .85em;
 $spacing-unit: 1.5em;
-$background: #fffdf6;
-$dark-background: #f6f4ec;
-$text-color: #171e35;
-$text-light-color: #50576b;
-$url-color: #2449de;
-$url-hover-color: #1433b0;
-$line-color: #d6d7d4;
+
+:root {
+  color-scheme: light;
+  --background: #fffdf6;
+  --surface: #f6f4ec;
+  --text: #171e35;
+  --muted: #50576b;
+  --link: #2449de;
+  --link-hover: #1433b0;
+  --line: #d6d7d4;
+  --portrait: #1839bd;
+  --quote-border: #242424;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --background: #111624;
+    --surface: #1c2335;
+    --text: #f2f1e9;
+    --muted: #b6bed2;
+    --link: #96b4ff;
+    --link-hover: #cedcff;
+    --line: #39445d;
+    --portrait: var(--link);
+    --quote-border: var(--link);
+  }
+}
+
+$background: var(--background);
+$dark-background: var(--surface);
+$text-color: var(--text);
+$text-light-color: var(--muted);
+$url-color: var(--link);
+$url-hover-color: var(--link-hover);
+$line-color: var(--line);
 
 @mixin mobile() {
   @media screen and (max-width: 650px) {

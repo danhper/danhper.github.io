@@ -1,4 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      #dots circle { fill: #53628b; }
+      g { stroke: #96b4ff; }
+    }
+  </style>
   <defs>
     <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
       <circle cx="5" cy="5" r="1" fill="#b3befa"/>
